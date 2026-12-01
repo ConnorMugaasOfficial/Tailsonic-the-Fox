@@ -1,0 +1,49 @@
+--TAILSONIC THE FOX 0.1.3.95X DECEMBER 1ST STATUS UPDATE--
+
+Hey everyone, Connor here.
+
+Wow... where did the year go? Eheh-... ...heh...
+
+...honestly, I do need to apologize for my excessive silence here with the last status update.
+
+...and that's giving me a /slightly unfortunate/ idea, as with how the year's been and how much time has passed since this update's first, and now very much OUTDATED pre-release.
+
+...I may have to delay 0.1.3.95x to next year. I'm still hoping pre-March 2027, though.
+
+Anyway... how have things been? Where's our status been?
+
+Well... the core concept of 0.1.3.95x's Release build has been completed for a while. Main problem is reorganization and surface label fixing.
+
+Reorganization is more difficult, as it involves the list labels, which require modifications to the actual code logic (aka, the loops for the menus)/
+
+Surface label fixing is more of just a reformat of old text, which is still in progress as we speak, even though it HAS been at least a month or two since I've last touched the release build... [I still have it on my current laptop, just haven't done much with it as of lately.]
+
+I'm also planning on providing official Developer Preview videos for the update, as with what I did for a while with Vs. Tailsonic...
+
+...but I guess you could say the main reason why I haven't been doing much is because I've been taking a break for a good portion of this year, with not only this, but other projects, as well.
+
+...but everyone needs to take breaks every now and then, right? Eheh...
+
+...
+
+Anyway... what else...
+
+You're probably wondering if I'm planning on adding any more /features/ to this next update...
+
+...and the answer is currently no. As I mentioned on line 15, the core concept of this update (primarily the Release build) is done already. I just need to finish polishing it up and such so it's ready to be messed around with by you guys.
+
+I may've also forgot about Patch 7 for the Developer builds for this update, which I think was for the logging system, but I promise I'll get to that, and both versions will be released before 0.1.4x development starts.
+
+I may provide some teasers soon for some progress updates. If you want to see the latest ones, check out my official Instagram account.
+
+...but anyway...
+
+...Development on this game, and on a lot of other projects, will for sure continue into next year.
+
+...and I guess I need to start getting ideas for End of 2026, in case I still actually plan on /doing/ another one...
+
+...but... yeah! Thanks for reading, and I hope to share more news and content soon!
+
+- Connor Mugaas Official
+
+_>uO/
